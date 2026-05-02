@@ -7,8 +7,8 @@
 - Studying Software Engineering at FIAP
 - Interested in tech, project management & problem-solving
 - Fluent in English (10+ years of study)
-- MUN award winner — strong public speaking background
-- Leadership experience in team environments
+- Math Olympiad medalist (national)
+- MUN award winner — strong public speaking background and leadership experience in team environments
 
 ---
 
@@ -29,14 +29,5 @@ Arduino-based light monitoring system for a winery environment.
 
 ---
 
-## Fun facts
-- 🏐 Volleyball player
-- 🎮 Gamer
-- 📺 Series binger
-- 🦸 Marvel fan
-
----
-
 ## Connect
 - 📸 Instagram: [@tamatayya](https://www.instagram.com/tamatayya)
-- 💼 LinkedIn: [Matheus Yukio Tamataya](https://www.linkedin.com/in/matheus-tamataya-b00412333/)
